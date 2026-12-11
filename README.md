@@ -4,11 +4,21 @@ Download Altajer Desktop for Windows, macOS, and Linux. This repo holds only ins
 
 ## Already have Altajer Desktop?
 
-No need to download anything — open **Settings → Check for updates** in the app. It downloads the latest version and installs it on restart.
+No need to download anything — open **Settings → Data & backups → Check for updates** in the app. It downloads the latest version and installs it on restart.
 
-## Latest
+## Latest — v0.1.1
 
-No release published yet. The first release will appear here once a version tag (e.g. `v0.1.2`) is pushed in `altajer-app/desktop`.
+| Platform | Download |
+| --- | --- |
+| Windows | [Altajer-Desktop-Setup-0.1.1.exe](https://github.com/altajer-app/desktop-releases/releases/download/v0.1.1/Altajer-Desktop-Setup-0.1.1.exe) (142 MB) |
+| macOS | [Altajer-Desktop-0.1.1.dmg](https://github.com/altajer-app/desktop-releases/releases/download/v0.1.1/Altajer-Desktop-0.1.1.dmg) (174 MB) |
+| Linux | [Altajer-Desktop-0.1.1.AppImage](https://github.com/altajer-app/desktop-releases/releases/download/v0.1.1/Altajer-Desktop-0.1.1.AppImage) (173 MB) |
+
+## All versions
+
+| Version | Release page |
+| --- | --- |
+| v0.1.1 | [v0.1.1](https://github.com/altajer-app/desktop-releases/releases/tag/v0.1.1) |
 
 See [all releases](https://github.com/altajer-app/desktop-releases/releases) — each release page lists its installers and update files (`latest.yml`, `latest-mac.yml`, `latest-linux.yml`).
 
